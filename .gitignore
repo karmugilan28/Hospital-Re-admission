@@ -1,0 +1,25 @@
+# Python
+karproject/
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+
+# Node
+node_modules/
+npm-debug.log*
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# ML Models (optional - remove if you want to include)
+*.pkl
+
+# Logs
+*.log
